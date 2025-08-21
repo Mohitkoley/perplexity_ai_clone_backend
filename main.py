@@ -45,6 +45,10 @@ async def websocket_chat_endpoint(websocket: WebSocket):
     # finally:
     #     await websocket.close()
 
+#test
+@app.get("/")
+def read_root():
+    return {"message": "Hello World"}
 
 #chat
 @app.post("/chat")
